@@ -1,0 +1,22 @@
+# Secrets — never commit
+api-token.txt
+auth.json
+models.json
+models.json.bak.*
+*.token
+*.key
+.env
+.env.*
+
+# Runtime state
+sessions/
+memory/
+*.log
+
+# Build / deps
+node_modules/
+dist/
+build/
+
+# OS
+.DS_Store
